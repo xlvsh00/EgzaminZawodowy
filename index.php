@@ -13,24 +13,18 @@
     <main>
         <section class="lewy">
             <h2>Personel</h2>
-            <form action="index.php" method="post">
-                <label>
-                    <input type="radio" name="status" value="Policjant" checked>
-                    Policjant
-                </label>
-                <label>
-                    <input type="radio" name="status" value="Ratownik">
-                    Ratownik
-                </label>
+            <form action="index.php" method="POST">
+                <label><input type="radio" name="status" value="Policjant" checked>Policjant</label>
+                <label><input type="radio" name="status" value="Ratownik">Ratownik</label>
                 <button type="submit" name="pokaz">Pokaż</button>
             </form>
         </section>
         <section class="prawy">
             <h2>Nowe zgłoszenie</h2>
-            <form action="index.php" method="post">
-                <label for="id_osoby">Wybierz id osoby z listy:</label>
-                <input type="number" id="id_osoby" name="id_osoby">
-                <button type="submit">Dodaj zgłoszenie</button>
+            <form action="index.php" method="POST">
+                <label>Wybierz id osoby z listy: </label>
+                <input type="number">
+                <button>Dodaj zgłoszenie</button>
             </form>
         </section>
     </main>
