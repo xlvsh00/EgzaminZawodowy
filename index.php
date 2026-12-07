@@ -14,8 +14,8 @@
         <section class="lewy">
             <h2>Personel</h2>
             <form action="index.php" method="POST">
-                <label><input type="radio" name="status" value="Policjant" checked>Policjant</label>
-                <label><input type="radio" name="status" value="Ratownik">Ratownik</label>
+                <label><input type="radio" name="status" value="Policjant" checked> Policjant</label>
+                <label><input type="radio" name="status" value="Ratownik"> Ratownik</label>
                 <button type="submit" name="pokaz">Pokaż</button>
             </form>
         </section>
