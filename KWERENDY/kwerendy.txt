@@ -1,0 +1,8 @@
+ZAD 1
+SELECT id, imie, nazwisko FROM personel WHERE status = 'policjant';
+ZAD 2
+SELECT typ, COUNT(id) FROM pojazdy GROUP BY typ;
+ZAD 3
+SELECT personel.id, personel.nazwisko FROM personel LEFT JOIN rejestr ON personel.id = rejestr.id_personel WHERE id_personel IS NULL;
+ZAD 4 
+INSERT INTO rejestr VALUES (NULL, CURDATE(), 1, 14);
