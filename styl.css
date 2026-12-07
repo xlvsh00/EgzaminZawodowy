@@ -15,9 +15,9 @@ header, footer{
     padding: 10px;
 }
 
-main{
+main {
     display: flex;
-    flex-wrap: row; 
+    flex-direction: row;
 }
 
 section{
